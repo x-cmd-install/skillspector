@@ -14,11 +14,11 @@ x install skillspector
 
 ## Code insight
 
-Total: **265,149** lines of code across **483** files in the top 5 languages.
+Total: **266,640** lines of code across **489** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 262,897 | 10,873 | 33,443 | 466 |
+| Python | 264,388 | 10,895 | 33,660 | 472 |
 | TypeScript | 1,040 | 12 | 82 | 2 |
 | JavaScript | 434 | 4 | 33 | 1 |
 | Yaml | 408 | 208 | 78 | 13 |
@@ -32,35 +32,27 @@ Total: **265,149** lines of code across **483** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.13.8` (2026-12-02)
-- **Last commit**: 2026-12-03
-- **Assets in release**: 2
+- **Latest**: `v2.13.9` (2026-12-04)
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 28,717 · **Forks**: 2,589 · **Open issues**: 466 · **Contributors**: 135
+- **Stars**: 28,812 · **Forks**: 2,608 · **Open issues**: 468 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 619 · **Open PRs**: 98 · **Closed issues**: 356 · **Open issues**: 110 · **Commits**: 3148
+- **Releases**: 27 · **Merged PRs**: 620 · **Open PRs**: 100 · **Closed issues**: 356 · **Open issues**: 112 · **Commits**: 3149
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 5 | 98 | 54 | 39 | 61 | 268 |
-| last60d | 2026-10-05 | 9 | 241 | 72 | 109 | 82 | 805 |
-| 90d | 2026-09-05 | 12 | 397 | 85 | 182 | 95 | 1149 |
-| last180d | 2026-06-07 | 26 | 608 | 98 | 348 | 109 | 1438 |
-| 360d | 2025-12-09 | 26 | 613 | 98 | 356 | 110 | 1445 |
-| last720d | 2024-12-14 | 26 | 613 | 98 | 356 | 110 | 3148 |
-
-## Release assets
-
-| Asset | Size | Target |
-|-------|-----:|--------|
-| [skillspector-2.13.8-py3-none-any.whl](https://github.com/nvidia/skillspector/releases/download/v2.13.8/skillspector-2.13.8-py3-none-any.whl) | 1.3 MiB | `other` |
-| [skillspector-2.13.8.tar.gz](https://github.com/nvidia/skillspector/releases/download/v2.13.8/skillspector-2.13.8.tar.gz) | 1.2 MiB | `native/unknown` |
+| 30d | 2026-11-05 | 5 | 71 | 55 | 34 | 60 | 269 |
+| last60d | 2026-10-06 | 10 | 232 | 74 | 103 | 83 | 806 |
+| 90d | 2026-09-06 | 13 | 396 | 86 | 181 | 96 | 1150 |
+| last180d | 2026-06-08 | 27 | 609 | 100 | 348 | 111 | 1439 |
+| 360d | 2025-12-10 | 27 | 614 | 100 | 356 | 112 | 1446 |
+| last720d | 2024-12-15 | 27 | 614 | 100 | 356 | 112 | 3149 |
 
 ## Improve this data
 
@@ -71,4 +63,4 @@ Install metadata for skillspector lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:25:24Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:55:22Z._

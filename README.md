@@ -14,13 +14,13 @@ x install skillspector
 
 ## Code insight
 
-Total: **266,710** lines of code across **489** files in the top 5 languages.
+Total: **266,864** lines of code across **489** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 264,455 | 10,897 | 33,663 | 472 |
-| TypeScript | 1,040 | 12 | 82 | 2 |
-| JavaScript | 434 | 4 | 33 | 1 |
+| Python | 264,539 | 10,897 | 33,677 | 472 |
+| TypeScript | 1,051 | 15 | 80 | 2 |
+| JavaScript | 493 | 4 | 37 | 1 |
 | Yaml | 408 | 208 | 78 | 13 |
 | Toml | 117 | 3 | 13 | 1 |
 
@@ -33,26 +33,26 @@ Total: **266,710** lines of code across **489** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.13.9` (2026-12-04)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 29,469 · **Forks**: 2,681 · **Open issues**: 491 · **Contributors**: 136
+- **Stars**: 29,528 · **Forks**: 2,691 · **Open issues**: 490 · **Contributors**: 136
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 624 · **Open PRs**: 173 · **Closed issues**: 357 · **Open issues**: 134 · **Commits**: 3152
+- **Releases**: 27 · **Merged PRs**: 625 · **Open PRs**: 166 · **Closed issues**: 357 · **Open issues**: 133 · **Commits**: 3159
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 60 | 124 | 27 | 77 | 134 |
-| last60d | 2026-10-12 | 10 | 207 | 143 | 99 | 104 | 700 |
-| 90d | 2026-09-12 | 11 | 380 | 157 | 174 | 116 | 1127 |
-| last180d | 2026-06-14 | 27 | 597 | 173 | 331 | 132 | 1413 |
-| 360d | 2025-12-16 | 27 | 618 | 173 | 357 | 134 | 1450 |
-| last720d | 2024-12-21 | 27 | 618 | 173 | 357 | 134 | 3152 |
+| 30d | 2026-11-12 | 5 | 55 | 116 | 23 | 74 | 138 |
+| last60d | 2026-10-13 | 10 | 207 | 136 | 97 | 103 | 704 |
+| 90d | 2026-09-13 | 11 | 379 | 150 | 173 | 115 | 1131 |
+| last180d | 2026-06-15 | 27 | 592 | 164 | 323 | 129 | 1417 |
+| 360d | 2025-12-17 | 27 | 619 | 166 | 357 | 133 | 1454 |
+| last720d | 2024-12-22 | 27 | 619 | 166 | 357 | 133 | 3159 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for skillspector lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:59:03Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:45:43Z._

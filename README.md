@@ -33,27 +33,27 @@ Total: **277,170** lines of code across **502** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.14.0` (2026-12-15)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 29,978 · **Forks**: 2,736 · **Open issues**: 530 · **Contributors**: 139
+- **Stars**: 30,022 · **Forks**: 2,756 · **Open issues**: 533 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 684 · **Open PRs**: 158 · **Closed issues**: 367 · **Open issues**: 163 · **Commits**: 3616
+- **Releases**: 28 · **Merged PRs**: 685 · **Open PRs**: 163 · **Closed issues**: 367 · **Open issues**: 166 · **Commits**: 3618
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 94 | 102 | 23 | 95 | 231 |
-| last60d | 2026-10-19 | 10 | 235 | 126 | 89 | 127 | 837 |
-| 90d | 2026-09-19 | 12 | 396 | 140 | 173 | 144 | 1270 |
-| last180d | 2026-06-21 | 28 | 623 | 156 | 313 | 156 | 1558 |
-| 360d | 2025-12-23 | 28 | 678 | 158 | 367 | 163 | 1643 |
-| last720d | 2024-12-28 | 28 | 678 | 158 | 367 | 163 | 3616 |
+| 30d | 2026-11-19 | 4 | 95 | 107 | 23 | 97 | 232 |
+| last60d | 2026-10-20 | 10 | 233 | 131 | 85 | 128 | 838 |
+| 90d | 2026-09-20 | 12 | 395 | 145 | 172 | 146 | 1271 |
+| last180d | 2026-06-22 | 28 | 611 | 161 | 299 | 159 | 1559 |
+| 360d | 2025-12-24 | 28 | 679 | 163 | 367 | 166 | 1644 |
+| last720d | 2024-12-29 | 28 | 679 | 163 | 367 | 166 | 3618 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for skillspector lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:20:11Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:23:45Z._

@@ -38,22 +38,22 @@ Total: **277,170** lines of code across **502** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 30,022 · **Forks**: 2,756 · **Open issues**: 533 · **Contributors**: 139
+- **Stars**: 30,078 · **Forks**: 2,769 · **Open issues**: 541 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 685 · **Open PRs**: 163 · **Closed issues**: 367 · **Open issues**: 166 · **Commits**: 3618
+- **Releases**: 28 · **Merged PRs**: 685 · **Open PRs**: 175 · **Closed issues**: 367 · **Open issues**: 174 · **Commits**: 3618
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 4 | 95 | 107 | 23 | 97 | 232 |
-| last60d | 2026-10-20 | 10 | 233 | 131 | 85 | 128 | 838 |
-| 90d | 2026-09-20 | 12 | 395 | 145 | 172 | 146 | 1271 |
-| last180d | 2026-06-22 | 28 | 611 | 161 | 299 | 159 | 1559 |
-| 360d | 2025-12-24 | 28 | 679 | 163 | 367 | 166 | 1644 |
-| last720d | 2024-12-29 | 28 | 679 | 163 | 367 | 166 | 3618 |
+| 30d | 2026-11-20 | 4 | 94 | 118 | 22 | 104 | 232 |
+| last60d | 2026-10-21 | 10 | 227 | 142 | 84 | 136 | 838 |
+| 90d | 2026-09-21 | 12 | 391 | 157 | 172 | 154 | 1271 |
+| last180d | 2026-06-23 | 28 | 601 | 172 | 290 | 166 | 1559 |
+| 360d | 2025-12-25 | 28 | 679 | 175 | 367 | 174 | 1644 |
+| last720d | 2024-12-30 | 28 | 679 | 175 | 367 | 174 | 3618 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for skillspector lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:23:45Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:52:56Z._
